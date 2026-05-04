@@ -1,0 +1,222 @@
+.container {
+  padding: 2rem 1.5rem;
+  max-width: 600px;
+  margin: 0 auto;
+  min-height: 100vh;
+}
+
+.header {
+  text-align: center;
+  margin-bottom: 2rem;
+}
+
+.title {
+  font-size: 1.75rem;
+  color: var(--text-primary);
+  margin-bottom: 0.5rem;
+}
+
+.subtitle {
+  font-size: 1rem;
+  color: var(--text-secondary);
+}
+
+/* SELETOR DE TIPO DE CONTA (MORADOR / PROFISSIONAL) */
+.typeSelector {
+  display: flex;
+  gap: 1rem;
+  margin-bottom: 2.5rem;
+}
+
+.typeButton {
+  flex: 1;
+  padding: 1rem;
+  border: 2px solid var(--border-color);
+  border-radius: var(--radius-md);
+  background-color: var(--surface-color);
+  color: var(--text-secondary);
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.2s;
+}
+
+.typeButton.active {
+  border-color: var(--primary-color);
+  color: var(--primary-color);
+  background-color: rgba(58, 109, 71, 0.05);
+}
+
+/* ESTRUTURA DO FORMULÁRIO */
+.form {
+  display: flex;
+  flex-direction: column;
+  gap: 2rem;
+}
+
+.fieldset {
+  border: 1px solid var(--border-color);
+  border-radius: var(--radius-md);
+  padding: 1.5rem;
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 1.25rem;
+  background-color: var(--surface-color);
+}
+
+.legend {
+  font-size: 1.125rem;
+  font-weight: 700;
+  color: var(--primary-color);
+  padding: 0 0.5rem;
+}
+
+.inputGroup {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+.inputGroup label {
+  font-weight: 500;
+  color: var(--text-primary);
+}
+
+.inputGroup input:not([type="checkbox"]):not([type="file"]) {
+  padding: 1rem;
+  font-size: 1rem;
+  border: 1px solid var(--border-color);
+  border-radius: var(--radius-md);
+  background-color: var(--bg-color);
+  color: var(--text-primary);
+  transition: border-color 0.2s;
+}
+
+.inputGroup input:focus {
+  outline: none;
+  border-color: var(--primary-color);
+  box-shadow: 0 0 0 3px rgba(58, 109, 71, 0.2);
+}
+
+/* LINHA DUPLA (CPF E DATA DE NASCIMENTO) */
+.row {
+  display: flex;
+  gap: 1rem;
+}
+
+.row > div {
+  flex: 1;
+}
+
+/* Responsividade para telas muito pequenas */
+@media (max-width: 480px) {
+  .row {
+    flex-direction: column;
+  }
+}
+
+/* TEXTOS DE AJUDA */
+.helpText {
+  font-size: 0.875rem;
+  color: var(--text-secondary);
+  margin: 0 0 0.5rem 0;
+}
+
+.helpTextSmall {
+  font-size: 0.75rem;
+  color: var(--text-secondary);
+  margin-top: 0.25rem;
+  display: block;
+}
+
+/* SELECT E TEXTAREA */
+.select,
+.form textarea {
+  width: 100%;
+  padding: 1rem;
+  font-size: 1rem;
+  border: 1px solid var(--border-color);
+  border-radius: var(--radius-md);
+  background-color: var(--bg-color);
+  color: var(--text-primary);
+  font-family: inherit;
+  resize: vertical;
+}
+
+.select:focus,
+.form textarea:focus {
+  outline: none;
+  border-color: var(--primary-color);
+  box-shadow: 0 0 0 3px rgba(58, 109, 71, 0.2);
+}
+
+/* CHECKBOXES COM BOM ESPAÇAMENTO PARA TOQUE */
+.checkboxGroup {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 1rem;
+  margin-bottom: 1rem;
+}
+
+.checkboxLabel {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  font-size: 0.95rem;
+  color: var(--text-primary);
+  cursor: pointer;
+  padding: 0.5rem;
+  border-radius: var(--radius-md);
+  transition: background-color 0.2s;
+}
+
+.checkboxLabel:hover {
+  background-color: rgba(0, 0, 0, 0.05);
+}
+
+.checkboxLabel input[type="checkbox"] {
+  width: 1.25rem;
+  height: 1.25rem;
+  accent-color: var(--primary-color);
+}
+
+/* INPUTS DE ARQUIVO (COMPROVANTE / FOTO) */
+input[type="file"] {
+  padding: 0.5rem;
+  font-size: 0.875rem;
+  border: 1px dashed var(--border-color);
+  background-color: transparent;
+}
+
+input[type="file"]::file-selector-button {
+  background-color: var(--primary-color);
+  color: white;
+  border: none;
+  padding: 0.5rem 1rem;
+  border-radius: var(--radius-md);
+  cursor: pointer;
+  margin-right: 1rem;
+  font-weight: 600;
+}
+
+/* BOTÃO DE FINALIZAR */
+.submitButton {
+  margin-top: 1rem;
+  padding: 1.25rem;
+  font-size: 1.125rem;
+  font-weight: bold;
+  background-color: var(--primary-color);
+  color: #FFFFFF;
+  border: none;
+  border-radius: var(--radius-md);
+  cursor: pointer;
+  transition: background-color 0.2s, transform 0.1s;
+}
+
+.submitButton:hover {
+  background-color: var(--primary-hover);
+}
+
+.submitButton:active {
+  transform: scale(0.98);
+}

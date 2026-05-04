@@ -1,0 +1,217 @@
+.wrapper {
+  background-color: var(--bg-color);
+  min-height: 100vh;
+}
+
+.header {
+  padding: 1.5rem;
+  max-width: 600px;
+  margin: 0 auto;
+}
+
+.backButton {
+  background: transparent;
+  border: none;
+  font-size: 1rem;
+  font-weight: 600;
+  color: var(--text-primary);
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  cursor: pointer;
+  padding: 0.5rem 0;
+}
+
+.container {
+  padding: 0 1.5rem 2rem 1.5rem;
+  max-width: 600px;
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+  gap: 2rem;
+}
+
+/* CABEÇALHO DO PERFIL */
+.profileHeader {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  background-color: var(--surface-color);
+  padding: 2rem 1.5rem;
+  border-radius: var(--radius-lg);
+  border: 1px solid var(--border-color);
+  box-shadow: 0 4px 12px rgba(0,0,0,0.05);
+}
+
+.photo {
+  width: 120px;
+  height: 120px;
+  border-radius: 50%;
+  object-fit: cover;
+  margin-bottom: 1rem;
+  border: 3px solid var(--surface-color);
+  box-shadow: 0 0 0 3px var(--primary-color);
+}
+
+.name {
+  font-size: 1.5rem;
+  color: var(--text-primary);
+  margin: 0 0 0.25rem 0;
+}
+
+.role {
+  font-size: 1rem;
+  color: var(--text-secondary);
+  margin: 0 0 1rem 0;
+}
+
+.ratingBadge {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  background-color: #FFF9C4;
+  padding: 0.5rem 1rem;
+  border-radius: var(--radius-lg);
+  color: #1A1A1A;
+  font-weight: bold;
+  font-size: 1.125rem;
+}
+
+.reviewCount {
+  font-size: 0.875rem;
+  font-weight: normal;
+}
+
+/* SEÇÕES COMUNS */
+.sectionTitle {
+  font-size: 1.25rem;
+  color: var(--text-primary);
+  margin: 0 0 1rem 0;
+  border-bottom: 2px solid var(--border-color);
+  padding-bottom: 0.5rem;
+}
+
+.bio {
+  font-size: 1rem;
+  line-height: 1.6;
+  color: var(--text-secondary);
+  margin: 0;
+}
+
+/* BOTÕES DE CONTATO */
+.actionButtons {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+  margin-bottom: 1rem;
+}
+
+.actionBtn {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.75rem;
+  padding: 1.25rem;
+  border-radius: var(--radius-md);
+  font-size: 1.125rem;
+  font-weight: bold;
+  border: none;
+  cursor: pointer;
+  transition: transform 0.2s, filter 0.2s;
+}
+
+.actionBtn:hover {
+  filter: brightness(0.9);
+  transform: translateY(-2px);
+}
+
+.primaryBtn {
+  background-color: var(--primary-color);
+  color: white;
+}
+
+.secondaryBtn {
+  background-color: #25D366; /* Verde tipo WhatsApp, baseado no seu design anterior */
+  color: white;
+}
+
+.paymentNotice {
+  font-size: 0.875rem;
+  color: var(--text-secondary);
+  text-align: center;
+  margin: 0;
+}
+
+/* ÁREA DE AVALIAÇÕES */
+.reviewsHeader {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border-bottom: 2px solid var(--border-color);
+  margin-bottom: 1rem;
+}
+
+.reviewsHeader .sectionTitle {
+  border-bottom: none;
+  margin: 0;
+  padding: 0;
+}
+
+.addReviewBtn {
+  background: transparent;
+  border: 1px solid var(--primary-color);
+  color: var(--primary-color);
+  padding: 0.5rem 1rem;
+  border-radius: var(--radius-md);
+  font-weight: 600;
+  cursor: pointer;
+  transition: background-color 0.2s, color 0.2s;
+}
+
+.addReviewBtn:hover {
+  background-color: var(--primary-color);
+  color: white;
+}
+
+.reviewsList {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+}
+
+.reviewCard {
+  background-color: var(--surface-color);
+  padding: 1.25rem;
+  border-radius: var(--radius-md);
+  border: 1px solid var(--border-color);
+}
+
+.reviewHeader {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 0.5rem;
+  color: var(--text-primary);
+}
+
+.reviewerName {
+  font-weight: 600;
+}
+
+.reviewDate {
+  font-size: 0.875rem;
+  color: var(--text-secondary);
+}
+
+.reviewStars {
+  font-size: 0.875rem;
+  margin-bottom: 0.5rem;
+}
+
+.reviewText {
+  font-size: 0.95rem;
+  color: var(--text-secondary);
+  line-height: 1.5;
+  margin: 0;
+}

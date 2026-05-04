@@ -1,0 +1,43 @@
+/* src/styles/global.css */
+:root {
+  /* Cores baseadas no wireframe */
+  --bg-color: #F8F9FA;
+  --surface-color: #FFFFFF;
+  --text-primary: #1A1A1A;
+  --text-secondary: #666666;
+  --primary-color: #3A6D47; /* O verde do botão de busca */
+  --primary-hover: #2C5436;
+  --border-color: #E0E0E0;
+  
+  /* Variáveis de Acessibilidade */
+  --font-multiplier: 1;
+  --base-font-size: calc(16px * var(--font-multiplier));
+  
+  /* Espaçamentos e Bordas */
+  --radius-md: 12px;
+  --radius-lg: 24px;
+}
+
+/* Classe que será ativada pelo botão de acessibilidade depois */
+body.alto-contraste {
+  --bg-color: #000000;
+  --surface-color: #121212;
+  --text-primary: #FFFFFF;
+  --text-secondary: #CCCCCC;
+  --primary-color: #00FF00;
+  --border-color: #FFFFFF;
+}
+
+body {
+  margin: 0;
+  padding: 0;
+  background-color: var(--bg-color);
+  color: var(--text-primary);
+  font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+  font-size: var(--base-font-size);
+  transition: all 0.3s ease; /* Transição suave ao mudar temas */
+}
+
+* {
+  box-sizing: border-box;
+}
